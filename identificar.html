@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>EcoScan | Identificar</title>
+  <link rel="stylesheet" href="css/styles.css">
+  <script src="script.js" defer></script>
+</head>
+<body class="scan-page">
+  
+  <header class="topbar">
+    <a class="logo" href="index.html">
+    <span class="logo-icon">♻</span> EcoScan</a>
+    <a class="top-link" href="index.html">← Inicio</a>
+  </header>
+
+  <main class="scan-main">
+    <div class="scan-intro">
+      <span class="tag">IDENTIFICADOR DE RESIDUOS</span>
+      <h1>insertar titulo</h1>
+      <p>Enfoca un objeto frente a la cámara para identificarlo.</p>
+    </div>
+
+    <section class="scanner">
+      <div class="camera-box" id="camera-box">
+        <video id="camera-video" autoplay playsinline muted></video>
+        <div class="camera-placeholder" id="camera-placeholder">
+          <div class="camera-symbol">◎</div>
+          <strong>Tu cámara aparecerá aquí</strong>
+          <span>Presiona el botón para comenzar.</span>
+        </div>
+        <div class="scan-corners" aria-hidden="true"><i></i><i></i><i></i><i></i></div>
+      </div>
+
+      <p class="camera-status" id="camera-status">Cámara desactivada</p>
+      <div class="camera-actions">
+        <button class="primary-button full-button" id="start-camera" type="button">Activar cámara</button>
+        <button class="secondary-button full-button" id="stop-camera" type="button" disabled>Detener cámara</button>
+      </div>
+
+      <section class="result-box" aria-live="polite">
+        <h2>insertar titulo</h2>
+        <div id="result-empty" class="result-empty">
+          El resultado de la identificación aparecerá aquí.
+        </div>
+        <div id="result-data" class="result-data" hidden>
+          <span class="result-category" id="result-category">Categoría</span>
+          <h3 id="result-object">Objeto identificado</h3>
+          <p><strong>Material:</strong> <span id="result-material">—</span></p>
+          <p><strong>Clasificación:</strong> <span id="result-classification">—</span></p>
+          <p><strong>Confianza:</strong> <span id="result-confidence">—</span></p>
+          <div class="advice"><strong>Recomendación</strong><p id="result-advice-text">—</p></div>
+        </div>
+
+      </section>
+      <p class="privacy">Se solicitará permiso para utilizar la cámara. Puedes detenerla en cualquier momento.</p>
+    </section>
+    
+  </main>
+
+  <footer><span>EcoScan</span><span>Clasifica hoy. Recicla mejor.</span></footer>
+</body>
+</html>
