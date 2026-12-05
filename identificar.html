@@ -8,20 +8,20 @@
   <script src="script.js" defer></script>
 </head>
 <body class="scan-page">
-  
   <header class="topbar">
-    <a class="logo" href="index.html">
-    <span class="logo-icon">♻</span> EcoScan</a>
-    <a class="top-link" href="index.html">← Inicio</a>
+    <a class="logo" href="index.html">♻ EcoScan</a>
+    <nav class="nav-links" aria-label="Navegación principal">
+      <a class="top-link" href="index.html">Inicio</a>
+      <a class="top-link" href="identificar.html" aria-current="page">Identificar</a>
+      <a class="top-link" href="materiales.html">Guía de materiales</a>
+    </nav>
   </header>
-
   <main class="scan-main">
     <div class="scan-intro">
       <span class="tag">IDENTIFICADOR DE RESIDUOS</span>
-      <h1>insertar titulo</h1>
+      <h1>¿Qué tipo de residuo es?</h1>
       <p>Enfoca un objeto frente a la cámara para identificarlo.</p>
     </div>
-
     <section class="scanner">
       <div class="camera-box" id="camera-box">
         <video id="camera-video" autoplay playsinline muted></video>
@@ -32,18 +32,14 @@
         </div>
         <div class="scan-corners" aria-hidden="true"><i></i><i></i><i></i><i></i></div>
       </div>
-
       <p class="camera-status" id="camera-status">Cámara desactivada</p>
       <div class="camera-actions">
         <button class="primary-button full-button" id="start-camera" type="button">Activar cámara</button>
         <button class="secondary-button full-button" id="stop-camera" type="button" disabled>Detener cámara</button>
       </div>
-
       <section class="result-box" aria-live="polite">
-        <h2>insertar titulo</h2>
-        <div id="result-empty" class="result-empty">
-          El resultado de la identificación aparecerá aquí.
-        </div>
+        <h2>Resultado de identificación</h2>
+        <div id="result-empty" class="result-empty">El resultado de la identificación aparecerá aquí.</div>
         <div id="result-data" class="result-data" hidden>
           <span class="result-category" id="result-category">Categoría</span>
           <h3 id="result-object">Objeto identificado</h3>
@@ -52,13 +48,11 @@
           <p><strong>Confianza:</strong> <span id="result-confidence">—</span></p>
           <div class="advice"><strong>Recomendación</strong><p id="result-advice-text">—</p></div>
         </div>
-
       </section>
       <p class="privacy">Se solicitará permiso para utilizar la cámara. Puedes detenerla en cualquier momento.</p>
+      <p class="privacy"><a class="top-link" href="materiales.html">Consulta la guía de materiales para saber cómo desecharlo.</a></p>
     </section>
-    
   </main>
-
   <footer><span>EcoScan</span><span>Clasifica hoy. Recicla mejor.</span></footer>
 </body>
 </html>
