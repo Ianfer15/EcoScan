@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Guía práctica para separar y preparar los materiales identificados por EcoScan.">
+  <title>EcoScan | Guía de materiales</title>
+  <link rel="stylesheet" href="css/styles.css">
+  <script src="materiales.js" defer></script>
+</head>
+<body class="guide-page">
+  <header class="topbar">
+    <a class="logo" href="index.html">♻ EcoScan</a>
+    <nav class="nav-links" aria-label="Navegación principal">
+      <a class="top-link" href="index.html">Inicio</a>
+      <a class="top-link" href="identificar.html">Identificar</a>
+      <a class="top-link" href="materiales.html" aria-current="page">Guía de materiales</a>
+    </nav>
+  </header>
+  <main class="guide-main">
+    <section class="guide-heading">
+      <span class="tag">GUÍA DE SEPARACIÓN</span>
+      <h1>¿Qué hacer con cada material?</h1>
+      <p>Busca el residuo que identificó EcoScan y sigue estas recomendaciones para prepararlo y desecharlo correctamente.</p>
+    </section>
+    <section class="guide-tools" aria-label="Buscar y filtrar materiales">
+      <input class="search-field" id="material-search" type="search" placeholder="Buscar un material..." aria-label="Buscar un material">
+      <div class="filter-list">
+        <button class="filter-button active" type="button" data-filter="todos" aria-pressed="true">Todos</button>
+        <button class="filter-button" type="button" data-filter="reciclable" aria-pressed="false">Reciclables</button>
+        <button class="filter-button" type="button" data-filter="organico" aria-pressed="false">Orgánicos</button>
+        <button class="filter-button" type="button" data-filter="especial" aria-pressed="false">Requieren atención</button>
+        <button class="filter-button" type="button" data-filter="rechazo" aria-pressed="false">No reciclables</button>
+      </div>
+    </section>
+    <section class="material-grid" id="material-grid" aria-live="polite">
+      <article class="material-card" data-category="reciclable" data-search="lata aluminio aluminio metal bebida">
+        <div class="material-top"><h2>Lata de aluminio</h2><span class="material-icon" aria-hidden="true">🥫</span></div>
+        <span class="material-type">Reciclable</span>
+        <p><strong>Ejemplos:</strong> latas de bebidas.</p>
+        <p><strong>Qué hacer:</strong> vacíala, enjuágala si tiene residuos y déjala secar. Aplástala solo si el sistema de recolección lo permite.</p>
+      </article>
+      <article class="material-card" data-category="reciclable" data-search="pet botella plastico tereftalato">
+        <div class="material-top"><h2>PET</h2><span class="material-icon" aria-hidden="true">🧴</span></div>
+        <span class="material-type">Reciclable</span>
+        <p><strong>Ejemplos:</strong> botellas de agua y refrescos (plástico #1).</p>
+        <p><strong>Qué hacer:</strong> vacía, enjuaga y seca la botella. Aplástala para reducir volumen. Separa la tapa si el centro de acopio lo solicita.</p>
+      </article>
+      <article class="material-card" data-category="reciclable" data-search="lata acero conserva metal">
+        <div class="material-top"><h2>Lata de acero</h2><span class="material-icon" aria-hidden="true">🥫</span></div>
+        <span class="material-type">Reciclable</span>
+        <p><strong>Ejemplos:</strong> latas de alimentos en conserva.</p>
+        <p><strong>Qué hacer:</strong> vacía y enjuaga el recipiente. Manipula con cuidado los bordes de la tapa para evitar cortaduras.</p>
+      </article>
+      <article class="material-card" data-category="organico" data-search="organico restos comida frutas verduras">
+        <div class="material-top"><h2>Residuo orgánico</h2><span class="material-icon" aria-hidden="true">🍃</span></div>
+        <span class="material-type">Orgánico</span>
+        <p><strong>Ejemplos:</strong> cáscaras de frutas, restos de verduras y residuos de comida.</p>
+        <p><strong>Qué hacer:</strong> sepáralo de los materiales reciclables. Puedes aprovecharlo mediante compostaje si tienes un sistema adecuado.</p>
+      </article>
+      <article class="material-card" data-category="especial" data-search="plastico otro plastico mixto envoltura">
+        <div class="material-top"><h2>Otro plástico</h2><span class="material-icon" aria-hidden="true">♻️</span></div>
+        <span class="material-type">Verificar aceptación</span>
+        <p><strong>Ejemplos:</strong> plásticos que no corresponden a PET ni HDPE.</p>
+        <p><strong>Qué hacer:</strong> revisa el símbolo o número de resina. No todos los plásticos se reciben en los centros de acopio; si no se acepta, deposítalo con los residuos no reciclables.</p>
+      </article>
+      <article class="material-card" data-category="especial" data-search="icopor poliestireno espuma embalaje">
+        <div class="material-top"><h2>Icopor</h2><span class="material-icon" aria-hidden="true">📦</span></div>
+        <span class="material-type">Verificar aceptación</span>
+        <p><strong>Ejemplos:</strong> bandejas, vasos y empaques de poliestireno expandido.</p>
+        <p><strong>Qué hacer:</strong> retira restos de comida y mantenlo separado. Su reciclaje es limitado; consulta si un centro de acopio lo recibe antes de llevarlo.</p>
+      </article>
+      <article class="material-card" data-category="reciclable" data-search="carton caja embalaje papel">
+        <div class="material-top"><h2>Cartón</h2><span class="material-icon" aria-hidden="true">📦</span></div>
+        <span class="material-type">Reciclable</span>
+        <p><strong>Ejemplos:</strong> cajas y empaques de cartón.</p>
+        <p><strong>Qué hacer:</strong> mantenlo limpio y seco, retira cintas y aplana las cajas para ocupar menos espacio. El cartón grasoso o mojado puede no ser aceptado.</p>
+      </article>
+      <article class="material-card" data-category="reciclable" data-search="hdpe pead plastico numero 2 detergente shampoo">
+        <div class="material-top"><h2>HDPE (plástico #2)</h2><span class="material-icon" aria-hidden="true">🧴</span></div>
+        <span class="material-type">Reciclable</span>
+        <p><strong>Ejemplos:</strong> envases de detergente, champú y algunos recipientes rígidos.</p>
+        <p><strong>Qué hacer:</strong> vacía, enjuaga y seca el envase. Comprueba que el centro de acopio reciba HDPE y separa las piezas si así lo solicita.</p>
+      </article>
+      <article class="material-card" data-category="reciclable" data-search="papel hojas periodico revistas">
+        <div class="material-top"><h2>Papel</h2><span class="material-icon" aria-hidden="true">📄</span></div>
+        <span class="material-type">Reciclable</span>
+        <p><strong>Ejemplos:</strong> hojas, periódicos y revistas sin plastificar.</p>
+        <p><strong>Qué hacer:</strong> mantenlo limpio y seco. Retira elementos que no sean papel. No mezcles papel sanitario, encerado o muy contaminado con el papel reciclable.</p>
+      </article>
+      <article class="material-card" data-category="especial" data-search="tetrapack tetra pak carton leche jugo">
+        <div class="material-top"><h2>Tetra Pak</h2><span class="material-icon" aria-hidden="true">🧃</span></div>
+        <span class="material-type">Verificar aceptación</span>
+        <p><strong>Ejemplos:</strong> envases de leche, jugo y bebidas multicapa.</p>
+        <p><strong>Qué hacer:</strong> vacía, enjuaga y escurre el envase; aplástalo para reducir volumen. Llévalo únicamente a un punto que reciba envases multicapa.</p>
+      </article>
+      <article class="material-card" data-category="reciclable" data-search="vidrio botella frasco envase">
+        <div class="material-top"><h2>Botella de vidrio</h2><span class="material-icon" aria-hidden="true">🍾</span></div>
+        <span class="material-type">Reciclable</span>
+        <p><strong>Ejemplos:</strong> botellas y frascos de vidrio.</p>
+        <p><strong>Qué hacer:</strong> vacía y enjuaga el envase. Evita romperlo y deposítalo en un punto que reciba vidrio; no lo mezcles con cerámica ni espejos.</p>
+      </article>
+      <article class="material-card" data-category="especial" data-search="vidrio otro cristal espejo ventana ceramica">
+        <div class="material-top"><h2>Otro vidrio</h2><span class="material-icon" aria-hidden="true">🔍</span></div>
+        <span class="material-type">Verificar aceptación</span>
+        <p><strong>Ejemplos:</strong> espejos, cristales de ventanas, vasos y vidrio resistente al calor.</p>
+        <p><strong>Qué hacer:</strong> no lo mezcles con botellas. Estos materiales tienen composiciones distintas y muchos programas no los aceptan. Protege los fragmentos y consulta el servicio local de residuos.</p>
+      </article>
+      <article class="material-card" data-category="rechazo" data-search="no reciclable otro basura rechazo contaminado">
+        <div class="material-top"><h2>Otro no reciclable</h2><span class="material-icon" aria-hidden="true">🗑️</span></div>
+        <span class="material-type">No reciclable</span>
+        <p><strong>Ejemplos:</strong> residuos mezclados o contaminados que no pueden recuperarse.</p>
+        <p><strong>Qué hacer:</strong> colócalo en la basura común, bien contenido. No lo deposites en el contenedor de reciclaje porque puede contaminar otros materiales.</p>
+      </article>
+    </section>
+    <aside class="guide-note">
+      <strong>Importante:</strong> estas son recomendaciones generales. La aceptación de materiales depende del centro de acopio y del servicio de recolección de tu localidad en Panamá. Confirma las condiciones antes de trasladarlos y nunca coloques residuos peligrosos o cortantes sueltos.
+    </aside>
+  </main>
+  <footer><span>EcoScan</span><span>Clasifica hoy. Recicla mejor.</span></footer>
+</body>
+</html>
