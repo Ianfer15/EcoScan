@@ -1,0 +1,44 @@
+{
+  "plastico": {
+    "nombre": "Plástico",
+    "material": "Plástico",
+    "rotulo": "Plástico",
+    "nota": "Enjuagar y aplastar"
+  },
+  "vidrio": {
+    "nombre": "Vidrio",
+    "material": "Vidrio",
+    "rotulo": "Vidrio",
+    "nota": "Sin tapas"
+  },
+  "papel_carton": {
+    "nombre": "Papel o cartón",
+    "material": "Papel y cartón",
+    "rotulo": "Papel y cartón",
+    "nota": "Limpio y seco"
+  },
+  "metal": {
+    "nombre": "Metal",
+    "material": "Metal",
+    "rotulo": "Metal",
+    "nota": "Enjuagar las latas"
+  },
+  "organico": {
+    "nombre": "Residuo orgánico",
+    "material": "Orgánico",
+    "rotulo": "Orgánico",
+    "nota": "Restos de comida y vegetales"
+  },
+  "tetrapak": {
+    "nombre": "Envase Tetra Pak",
+    "material": "Envase multicapa",
+    "rotulo": "Tetra Pak",
+    "nota": "Vaciar, enjuagar y aplastar"
+  },
+  "no_reciclable": {
+    "nombre": "Residuo no reciclable",
+    "material": "Varios",
+    "rotulo": "No reciclable",
+    "nota": "Residuo general"
+  }
+}

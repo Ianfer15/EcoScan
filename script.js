@@ -25,8 +25,7 @@ document.addEventListener("DOMContentLoaded", () => {
       startButton.disabled = true;
       stopButton.disabled = false;
 
-      // INTEGRACIÓN IA: el flujo de video está disponible en la variable `video`.
-      // El modelo puede analizar sus fotogramas desde aquí.
+      EcoDetector.iniciar(video);
     } catch (error) {
       console.error(error);
       let message = "No se pudo activar la cámara.";
@@ -42,6 +41,7 @@ document.addEventListener("DOMContentLoaded", () => {
       stream.getTracks().forEach(track => track.stop());
       stream = null;
     }
+    EcoDetector.detener();
     video.srcObject = null;
     cameraBox.classList.remove("active");
     status.textContent = "Cámara desactivada";
