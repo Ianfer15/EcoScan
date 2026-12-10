@@ -19,7 +19,7 @@
   "use strict";
 
   // ---------- Configuración (lo único que normalmente se toca) ----------
-  const RUTA_MODELO = "modelo/best.onnx";
+  const RUTA_MODELO = "modelo/best2.onnx";
   const RUTA_CLASES = "modelo/clases.json";
   const RUTA_DESTINOS = "modelo/destinos.json";
   const TAMANO_ENTRADA = 640;      // debe coincidir con imgsz al exportar el modelo
